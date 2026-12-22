@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Aurora Kart: Lantern Circuit</title>
+<style>
+  html,body{margin:0;padding:0;background:#070b1e;height:100%;overflow:hidden;
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(120% 90% at 50% 0%,#14224d 0%,#070b1e 70%);}
+  canvas{display:block;border-radius:10px;box-shadow:0 24px 80px rgba(0,0,0,.65),0 0 0 1px rgba(140,220,255,.18);}
+  .touch{position:fixed;bottom:14px;z-index:5;display:none;gap:10px;}
+  .touch button{width:64px;height:64px;border-radius:50%;border:2px solid rgba(160,230,255,.55);
+    background:rgba(10,20,45,.55);color:#dff6ff;font-size:22px;font-weight:700;touch-action:none;}
+  .touch button:active{background:rgba(50,160,220,.55);}
+  #touchL{left:14px;} #touchR{right:14px;}
+  body.coarse .touch{display:flex;}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<div class="touch" id="touchL">
+  <button data-k="left" aria-label="steer left">&#9664;</button>
+  <button data-k="right" aria-label="steer right">&#9654;</button>
+</div>
+<div class="touch" id="touchR">
+  <button data-k="item" aria-label="use item">&#9733;</button>
+  <button data-k="drift" aria-label="drift">DR</button>
+  <button data-k="down" aria-label="brake">&#9660;</button>
+  <button data-k="up" aria-label="accelerate">&#9650;</button>
+</div>
+<script src="src/audio.js"></script>
+<script src="src/world.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
