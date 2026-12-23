@@ -4,12 +4,15 @@
 [![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/xuning5618-png/makefun-kart-game/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 [![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/xuning5618-png/makefun-kart-game/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
-A pseudo-3D kart racer under the aurora: three laps against five AI rivals on
+A true-3D kart racer under the aurora: three laps against five AI rivals on
 a lantern-lit circuit of hairpins, S-bends and boost pads. Drift through the
 bends to charge a mini-turbo, smash item boxes for mushrooms, shells, bananas
 and stars (the odds favour whoever is losing), and fight for the chequered
-flag. Plain Canvas 2D, zero libraries, zero network, zero external assets —
-every sound is synthesized with WebAudio.
+flag. Rendered by an original pinhole-camera 3D engine on plain Canvas 2D:
+the circuit is rebuilt each frame as a banked 3D ribbon and every kart,
+lantern post, pine and mountain is a shaded, fogged, painter-sorted
+solid. Zero libraries, zero network, zero external assets — every sound
+is synthesized with WebAudio.
 
 ## Play
 
@@ -30,8 +33,12 @@ node main.ts           # build the make.fun dossier into ./out
 
 ## Features
 
-- Segment-based pseudo-3D road with hills, centrifugal drift, off-road
-  slowdown, fog, parallax aurora/mountains, and a start gantry with lanterns.
+- True 3D world: heading-integrated banked ribbon road with hills,
+  centrifugal drift, off-road slowdown, depth fog, solid 3D karts with
+  spinning wheels and ground shadows, lantern posts, snow banks with
+  glowing guide strips, pine forests, 3D mountains and a lantern gantry.
+- Chase camera with lateral lag, roll into bends, speed bob and a
+  boost-widened field of view.
 - Full race structure: countdown, live position + rival gaps, lap timing and
   best lap, final-lap call, results table, minimap with all six racers.
 - Five AI rivals with distinct pace, racing lines, banana avoidance,
